@@ -1,0 +1,46 @@
+test_positive = [
+    1,  # High Blood Pressure
+    1,  # High Cholesterol
+    0,  # Had Cholesterol Check
+    35.0,  # BMI
+    1,  # Smoker
+    1,  # Stroke
+    1,  # Heart Disease or Heart Attack
+    0,  # Physical Activity
+    0,  # Eats Fruits Regularly
+    0,  # Eats Vegetables Regularly
+    1,  # Heavy Alcohol Consumption
+    0,  # Has Any Healthcare Coverage
+    1,  # Avoided Doctor Due to Cost
+    0,  # General Health
+    20,  # Days of Poor Mental Health
+    25,  # Days of Poor Physical Health
+    1,  # Difficulty Walking
+    1,  # Sex: Male
+    65,  # Age
+    0,  # Income
+    0   # Education
+]
+test_negative = [
+    0,  # High Blood Pressure
+    0,  # High Cholesterol
+    1,  # Had Cholesterol Check
+    22.5,  # BMI
+    0,  # Smoker
+    0,  # Stroke
+    0,  # Heart Disease or Heart Attack
+    1,  # Physical Activity
+    1,  # Eats Fruits Regularly
+    1,  # Eats Vegetables Regularly
+    0,  # Heavy Alcohol Consumption
+    1,  # Has Any Healthcare Coverage
+    0,  # Avoided Doctor Due to Cost
+    4,  # General Health
+    0,  # Days of Poor Mental Health
+    0,  # Days of Poor Physical Health
+    0,  # Difficulty Walking
+    0,  # Sex: Female
+    30,  # Age
+    4,  # Income
+    4   # Education
+]
